@@ -1,3 +1,2 @@
 Welcome to the springboot-study wiki!
-
-https://drive.google.com/file/d/1mvsFagfILOk0-geFLxFy0ZBxHLmqR-Mn/view![](https://drive.google.com/file/d/1mvsFagfILOk0-geFLxFy0ZBxHLmqR-Mn/view)
+<iframe src="https://drive.google.com/file/d/1mvsFagfILOk0-geFLxFy0ZBxHLmqR-Mn/preview" width="640" height="480"></iframe>
